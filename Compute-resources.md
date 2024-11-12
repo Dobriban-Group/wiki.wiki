@@ -1,5 +1,5 @@
-
-### Cluster access
+# Locust Cluster
+## Cluster access
 To use the Locust cluster, currently need approval from Dylan Small and Eric Wong. Reach out to [Dylan](mailto:dsmall@wharton.upenn.edu), [Eric Wong](mailto:exwong@seas.upenn.edu), [CETS](mailto:cets@seas.upenn.edu), and CC Edgar, and ask for access to the Stats node of the Locust Cluster.
 
 ### Checking available resources
