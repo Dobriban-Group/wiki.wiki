@@ -54,5 +54,9 @@ Then in VSCode just connect to locust-node9 as the host, and it will forward you
 
 ### Using GPU
 Varies depending on what program you're using. E.g. JAX will automatically detect available devices, PyTorch requires you to specify that you're using `cuda`, etc.
-Basically though, if you're only doing small development work you can allocate 1 or 2 GPU to your VS Code session. Be careful though, as this reserves the resource and blocks other from using it. So DO NOT request a bunch of GPU and then leave your session idle. 
+
+Basically though, if you're only doing small development work you can allocate 1 or 2 GPU to your VS Code session. 
+
+Be careful though, as this reserves the resource and blocks other from using it. So DO NOT request a bunch of GPU and then leave your session idle. 
+
 If you're running a long job you should really submit it with `srun` (for a script with a single process) or `sbatch` (for an array job)
