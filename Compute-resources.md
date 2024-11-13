@@ -6,8 +6,12 @@ To use the Locust cluster, currently need approval from Dylan Small and Eric Won
 
 
 ### Allocating Resources
-The Locust cluster uses the [SLURM](https://slurm.schedmd.com) scheduler to manage resources - it is open-source and well-documented, thankfully (see a good cheatsheet [here](https://slurm.schedmd.com/pdfs/summary.pdf). The idea is that you submit a request for resources, and that request is queued and granted when the resources become available. You must specify a time limit -- you can't request resources indefinitely. 
+The Locust cluster uses the [SLURM](https://slurm.schedmd.com) scheduler to manage resources - it is open-source and well-documented, thankfully (see a good cheatsheet [here](https://slurm.schedmd.com/pdfs/summary.pdf). 
+
+The idea is that you submit a request for resources, and that request is queued and granted when the resources become available. You must specify a time limit -- you can't request resources indefinitely. 
+
 We're on the `whartonstat` partition of the cluster and have some GPUs available!
+
 A minimal example of a resource request might look something like:
 
 `salloc -t 60 -p whartonstat`
