@@ -11,9 +11,12 @@ We're on the `whartonstat` partition of the cluster and have some GPUs available
 A minimal example of a resource request might look something like:
 
 `salloc -t 60 -p whartonstat`
+
 This submits your resource request to our available resource queue, and starts an interactive job that will last 60 minutes.
 A more complete request:
+
 `salloc --job-name=code --time=00-10:30:00  --partition=whartonstat --mem=20G --gpus=1`
+
 Which allocates 20GB of RAM and 1 GPU machine for your session for 10 hours and 30 min. There are lots more options.
 Right now we only have node9 available, but in general you can check where the job has been allocated with `squeue`.
 
